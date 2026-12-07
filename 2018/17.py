@@ -141,6 +141,7 @@ def part1(data):
 	return sum(1 for position, mapData in simulatedMap.items() if mapData in ('|', '~') and position[1] >= topmost_y)
 
 def part2(data):
+	# There seems to be no issue in the flowing code but rather the stable water conversion code...
 	simulatedMap = simulate(data)
 	# print_map(simulatedMap)
 
