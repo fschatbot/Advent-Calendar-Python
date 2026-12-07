@@ -4,7 +4,7 @@
 import re
 
 split_data = True
-completed = False
+completed = 1
 raw_data = None # Not To be touched
 
 # This entire function was taken from 2016\23.py and modified
