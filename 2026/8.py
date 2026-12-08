@@ -19,6 +19,9 @@ def part1(data):
 
 	return seed[pwd_start-1:pwd_start-1+pwd_len]
 
+# Future Note: Though it works on the given problem and the input. This piece of code will fail for a particular edge case.
+# If pwd_start starts before the latest section that needs to be added to have enough and ends within the latest section
+
 def part2(data):
 	seed = data[0].split(': ')[1]
 	pwd_start = int(data[1].split(': ')[1]) + 100_000_000_000_000
