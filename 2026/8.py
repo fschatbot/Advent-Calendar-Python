@@ -17,9 +17,6 @@ def part1(data):
 		seed = seed + seed[N-1:N-1+N][::-1]
 		N += 1
 
-	# Dump the string in a new file
-	open('2026/inputs/8.dump.txt', 'w').write(seed)
-
 	return seed[pwd_start-1:pwd_start-1+pwd_len]
 
 def part2(data):
