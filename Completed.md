@@ -6,7 +6,7 @@ Parts Completed: 371/600 (61.83%)
 <br>
 Days Completed: 176/300 (58.67%)
 <br>
-Lines of code: 10421
+Lines of code: 10429
 
 ### Legend
 
