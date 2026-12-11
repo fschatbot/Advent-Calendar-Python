@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 split_data = True
-completed = 1
+completed = True
 raw_data = None # Not To be touched
 
 NaN = float('NaN')
